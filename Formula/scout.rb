@@ -6,27 +6,27 @@ class Scout < Formula
   desc "Feature-complete port of ripgrep to .NET Native AOT"
   homepage "https://github.com/willibrandon/scout"
   license "MIT"
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
       url "https://github.com/willibrandon/scout/releases/download/v#{version}/scout-osx-arm64.tar.gz"
-      sha256 "4301e39808da8e877907d0fd5ddd156e8a24bbe2372b640ad4241ff43675bbf3"
+      sha256 "4942a1ab9f182fe71f1f77f42e3b88e88a6f070ddc34829cfbafdcc970aa32ba"
     end
     on_intel do
       url "https://github.com/willibrandon/scout/releases/download/v#{version}/scout-osx-x64.tar.gz"
-      sha256 "5be475c20fa68ada29e8e2cabee34f89c9b479d4b415ba46ceb35dc7fa815af4"
+      sha256 "3f4731b0f371040ff75398b7ecce01b0e9f656fc1de518d330acfb9acb69918b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/willibrandon/scout/releases/download/v#{version}/scout-linux-arm64.tar.gz"
-      sha256 "6d9063c79bf074e61517c8bb11358c98f758c866544c8c3f7e32880e09b569c6"
+      sha256 "9237865a461788beb39d0b0a72957c5c4a27e3279f329b2b386a455dceb6cc56"
     end
     on_intel do
       url "https://github.com/willibrandon/scout/releases/download/v#{version}/scout-linux-x64.tar.gz"
-      sha256 "882f371b2d171a899a10bbc01606bfa00c1d49215cff1105b4a649db4b613a19"
+      sha256 "09244e33561b1e8ead5efed539b5ee5dd39478c35ff15149a081f0c26a9dd776"
     end
   end
 
