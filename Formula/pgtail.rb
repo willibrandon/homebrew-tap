@@ -7,27 +7,27 @@ class Pgtail < Formula
   desc "Interactive PostgreSQL log tailer with auto-detection and color output"
   homepage "https://github.com/willibrandon/pgtail"
   license "MIT"
-  version "0.8.2"
+  version "0.9.0"
 
   on_macos do
     on_arm do
       url "https://github.com/willibrandon/pgtail/releases/download/v#{version}/pgtail-macos-arm64.tar.gz"
-      sha256 "711522c97d9e3bd2d7bedd5c5181b2bd737989e1e10d1c8185d0ff766a368739"
+      sha256 "7feda643a72f42fecc195afbfa2bb93a5a8b022a47cda04a702421e2d7fcdf70"
     end
     on_intel do
       url "https://github.com/willibrandon/pgtail/releases/download/v#{version}/pgtail-macos-x86_64.tar.gz"
-      sha256 "7f719d9e111aade67abafd200f5b00eeb6038a139551d6685eca5c15f063eb37"
+      sha256 "ef80370100203b2257616b39058566af3d79f3ded838e20286b2c98ca498ebc8"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/willibrandon/pgtail/releases/download/v#{version}/pgtail-linux-arm64.tar.gz"
-      sha256 "ec391e44d34cdc2244ab23f78fd083593c32fad92db0f06a2ff92626914d97c2"
+      sha256 "c231892367d5e515c5dd3adcba69f7a21e6a858e1dbf57016e3520087f19be89"
     end
     on_intel do
       url "https://github.com/willibrandon/pgtail/releases/download/v#{version}/pgtail-linux-x86_64.tar.gz"
-      sha256 "f1089480e825ae07523882f7d6a05d1b3bde1e603fbabe8d1f1a3d1d8bc24fd9"
+      sha256 "c5f6884e9cc66577bbe891ae0344d28e542a439c9f993e04e50ff5f4da29caa1"
     end
   end
 
