@@ -4,28 +4,28 @@
 class Picket < Formula
   desc "Native AOT secrets scanner with Gitleaks-compatible and Picket-native modes"
   homepage "https://github.com/willibrandon/picket"
-  version "0.2.12"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/willibrandon/picket/releases/download/v0.2.12/picket-v0.2.12-osx-arm64.tar.gz"
-      sha256 "13ad40a5d58e3664e2a8953800136efc91ca6ce61f40a64f85394358246e32b1"
+      url "https://github.com/willibrandon/picket/releases/download/v0.3.0/picket-v0.3.0-osx-arm64.tar.gz"
+      sha256 "e8803fc615804bd1ca98df79d2cd5d61e7c8ff7896d92c18639929c8eb22bdcd"
     end
     on_intel do
-      url "https://github.com/willibrandon/picket/releases/download/v0.2.12/picket-v0.2.12-osx-x64.tar.gz"
-      sha256 "e9e240d69c75536e5614846c8adc094815511dd2e432b534d8350eac8458fb64"
+      url "https://github.com/willibrandon/picket/releases/download/v0.3.0/picket-v0.3.0-osx-x64.tar.gz"
+      sha256 "c74ef34dacd50fe2fc6caaedc8d731fcd9df478604e7f6bf57d38717e413c2f0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/willibrandon/picket/releases/download/v0.2.12/picket-v0.2.12-linux-arm64.tar.gz"
-      sha256 "d0dc2bd947a4012f32da4e20a06dbdd8d82739469e73adc0edaa8514e11b6155"
+      url "https://github.com/willibrandon/picket/releases/download/v0.3.0/picket-v0.3.0-linux-arm64.tar.gz"
+      sha256 "96b63166e40ff2bbc41a9fba53ab56caf9c00366ec20a0f19def27e82bb2746c"
     end
     on_intel do
-      url "https://github.com/willibrandon/picket/releases/download/v0.2.12/picket-v0.2.12-linux-x64.tar.gz"
-      sha256 "1a2ee9dcf0ed52bc3cc262b8f3058b9d9aed887a580519aeedc8f85f9239bbde"
+      url "https://github.com/willibrandon/picket/releases/download/v0.3.0/picket-v0.3.0-linux-x64.tar.gz"
+      sha256 "77e3a7d67365259142cd621a2bc827d8ab86d6f4c4eb986192d6afdf15534a96"
     end
   end
 
